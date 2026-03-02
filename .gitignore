@@ -134,3 +134,12 @@ build_artifacts
 
 # minian intermediate
 minian_intermediate
+
+# local analysis artifacts
+artifact/
+demo_data/cents.pkl
+demo_data/mappings.pkl
+demo_data/shiftds.nc
+elife-70661-v2.pdf
+minian/test/data/
+reproduction_report.md
